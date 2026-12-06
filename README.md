@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2470-removing-stars-from-a-string](https://github.com/kimpra2989/leet-code/tree/master/2470-removing-stars-from-a-string) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/kimpra2989/leet-code/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2492-length-of-the-longest-alphabetical-continuous-substring](https://github.com/kimpra2989/leet-code/tree/master/2492-length-of-the-longest-alphabetical-continuous-substring) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kimpra2989/leet-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3797-design-spreadsheet](https://github.com/kimpra2989/leet-code/tree/master/3797-design-spreadsheet) |
 ## Sorting
 |  |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/kimpra2989/leet-code/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2470-removing-stars-from-a-string](https://github.com/kimpra2989/leet-code/tree/master/2470-removing-stars-from-a-string) |
 | [2846-robot-collisions](https://github.com/kimpra2989/leet-code/tree/master/2846-robot-collisions) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kimpra2989/leet-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Simulation
 |  |
 | ------- |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2551-apply-operations-to-an-array](https://github.com/kimpra2989/leet-code/tree/master/2551-apply-operations-to-an-array) |
 | [2846-robot-collisions](https://github.com/kimpra2989/leet-code/tree/master/2846-robot-collisions) |
 | [3336-water-bottles-ii](https://github.com/kimpra2989/leet-code/tree/master/3336-water-bottles-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kimpra2989/leet-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/kimpra2989/leet-code/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 ## Prefix Sum
 |  |
